@@ -20,4 +20,6 @@ The add-on collects nothing and sends nothing over the internet. It only sees th
 * `npm run lint:firefox` checks the add-on for Firefox
 * `npm run build` builds `web-ext-artifacts/open_in_wikimanitas-<version>.firefox.zip` and `.chrome.zip`
 
+GitHub does all three for every push; the zips are under "Artifacts" of a run.
+
 To try it in Firefox: `about:debugging`, "This Firefox", "Load Temporary Add-on" and choose `manifest.json`. In Chrome: `npm run build`, then `chrome://extensions`, "Developer mode", "Load unpacked" and choose `dist/chrome`.
