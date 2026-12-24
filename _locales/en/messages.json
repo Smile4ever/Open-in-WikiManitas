@@ -1,0 +1,17 @@
+{
+	"extensionName": {
+		"message": "Open in WikiManitas"
+	},
+	"extensionDescription": {
+		"message": "Opens a Wikipedia page in the WikiManitas app, to edit it there."
+	},
+	"openPage": {
+		"message": "Open this page in WikiManitas"
+	},
+	"openLink": {
+		"message": "Open link in WikiManitas"
+	},
+	"notAWiki": {
+		"message": "This is not a page of Wikipedia or a sister project"
+	}
+}
